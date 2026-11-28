@@ -350,3 +350,192 @@ body{background:var(--paper);color:var(--text);font-family:Arial,"Helvetica Neue
 @media(max-width:390px){.container{width:calc(100% - 30px)}.hero h1{font-size:72px}.hero-actions{gap:8px}.button{min-height:45px;padding-inline:12px;gap:12px;font-size:9px}.metric-item strong{font-size:34px}.metric-item span{font-size:8px}.career-path{padding-inline:8px}.career-step b{font-size:8px}.career-step small{font-size:7px}.education-card{grid-template-columns:1fr;gap:13px;padding:22px}.contact-link strong{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 @media print{.hero{background:white}.hero-visual{box-shadow:none}.project-card{grid-column:span 6!important}}
+
+
+/* ===== Editorial Engineering Portfolio Refresh ===== */
+:root{
+  --ink:#17241f;--ink-2:#24362f;--paper:#f4f3ed;--paper-2:#e9e9df;
+  --olive:#8a9c65;--olive-dark:#63774c;--line:rgba(23,36,31,.16);
+  --muted:#69746d;--display:clamp(2.8rem,7vw,6.9rem);
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--paper);color:var(--ink);font-family:Inter,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.012em}
+.container{width:min(1240px,calc(100% - 64px))}
+.site-header{background:rgba(244,243,237,.94)!important;border-bottom:1px solid var(--line)!important;backdrop-filter:blur(16px);position:sticky;top:0;z-index:50}
+.nav-shell{min-height:78px}
+.wordmark{font-size:1.8rem!important;font-weight:850;letter-spacing:-.09em;color:var(--ink)!important}
+.primary-nav a{font-size:.73rem!important;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.primary-nav .nav-contact{background:var(--ink)!important;color:var(--paper)!important;border-radius:2px;padding:13px 18px!important}
+.hero{background:var(--ink)!important;color:#f4f3ed!important;padding:76px 0 26px!important;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(16,31,25,.98) 0%,rgba(16,31,25,.93) 42%,rgba(16,31,25,.35) 100%);z-index:0}
+.hero-grid{position:relative;z-index:1;grid-template-columns:minmax(0,1fr) minmax(280px,.82fr)!important;gap:5vw!important;align-items:center!important}
+.hero-copy{max-width:660px}
+.eyebrow,.hero-kicker,.section-index,.project-location,.project-domain,.visual-topline,.visual-caption,.timeline-date,.contact-link-label{letter-spacing:.16em!important;font-size:.68rem!important;font-weight:750!important}
+.hero h1{font-size:var(--display)!important;line-height:.91!important;letter-spacing:-.075em!important;font-weight:800!important;margin:24px 0!important}
+.hero h1 span{color:#b5c58e!important}
+.hero h1 i{color:#a6bb7d!important}
+.hero-role{font-size:clamp(1.2rem,2.2vw,1.8rem)!important;line-height:1.25!important;letter-spacing:-.04em!important;font-weight:650!important}
+.hero-lead{font-size:.92rem!important;line-height:1.7!important;color:#d2dbd2!important;max-width:560px}
+.hero-summary{font-size:.88rem!important;line-height:1.85!important;color:#aebbb0!important;max-width:550px}
+.hero-actions{gap:12px!important;margin-top:30px!important}
+.button{border-radius:2px!important;padding:15px 20px!important;font-size:.73rem!important;font-weight:750!important;letter-spacing:.04em}
+.button-accent{background:#b5c58e!important;color:#17241f!important}
+.button-ghost{border:1px solid rgba(244,243,237,.42)!important;color:#f4f3ed!important}
+.affiliation-line{border-top:1px solid rgba(244,243,237,.2)!important;margin-top:38px!important;padding-top:22px!important}
+.affiliation-mark{border-color:#9eae7d!important;color:#b5c58e!important}
+.affiliation-line strong{font-size:.85rem!important}
+.affiliation-line small{color:#aebbb0!important}
+.hero-visual{position:relative!important;min-height:520px!important;border:1px solid rgba(233,239,225,.22)!important;border-radius:2px!important;background-image:url("https://www.grundfos.com/content/dam/global/page-assets/learn/research-and-insights/hero/learn-article-whitepaper-water-utility-wastewater-se-sl-2-hero-master.jpg")!important;background-size:cover!important;background-position:center!important;box-shadow:18px 18px 0 rgba(180,197,142,.12)!important;overflow:hidden!important}
+.hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,29,24,.15),rgba(12,29,24,.85))!important;z-index:1}
+.hero-visual .visual-topline,.hero-visual .visual-caption{position:absolute;left:22px;right:22px;z-index:2;color:#e6ebdf!important}
+.hero-visual .system-illustration{display:none!important}
+.hero-visual .visual-topline{top:20px}
+.hero-visual .visual-caption{bottom:20px;border-top:1px solid rgba(230,235,223,.3);padding-top:16px}
+.visual-index{z-index:2!important;right:18px!important;bottom:68px!important;font-size:clamp(2rem,4vw,4rem)!important;line-height:.86!important;letter-spacing:-.08em!important;color:rgba(242,244,235,.88)!important}
+.hero-bottom{position:relative;z-index:1;color:#b4c0b4!important;border-color:rgba(244,243,237,.2)!important;margin-top:58px!important;padding-top:20px!important;font-size:.65rem!important;letter-spacing:.16em!important}
+.metric-strip{background:#e5e7dc!important;border-bottom:1px solid var(--line)!important}
+.metric-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;padding:28px 0!important}
+.metric-item{border-right:1px solid var(--line)!important;padding:4px 22px!important}
+.metric-item:first-child{padding-left:0!important}
+.metric-item:last-child{border:0!important}
+.metric-item strong{font-size:clamp(2.2rem,4vw,4rem)!important;letter-spacing:-.08em!important;color:var(--ink)!important}
+.metric-item span{font-size:.77rem!important;line-height:1.6!important;color:var(--muted)!important}
+.section{padding:110px 0!important}
+.section-heading{display:grid!important;grid-template-columns:1.1fr .7fr!important;gap:7vw!important;align-items:end!important;margin-bottom:58px!important}
+.section-heading h2{font-size:clamp(2.5rem,5vw,5rem)!important;line-height:.98!important;letter-spacing:-.075em!important;font-weight:800!important}
+.section-heading h2 em{font-style:normal!important;color:var(--olive-dark)!important}
+.section-intro{font-size:.92rem!important;line-height:1.85!important;color:var(--muted)!important;max-width:460px}
+.section-index{color:var(--olive-dark)!important;margin-bottom:20px!important}
+.profile-layout{grid-template-columns:1.15fr .7fr!important;gap:8vw!important}
+.large-copy{font-size:clamp(1.3rem,2.5vw,2rem)!important;line-height:1.45!important;letter-spacing:-.035em!important}
+.profile-copy p:not(.large-copy){font-size:.9rem!important;line-height:1.9!important;color:var(--muted)!important}
+.profile-aside{background:#e7e8de!important;border:1px solid var(--line)!important;padding:28px!important}
+.focus-list li{border-bottom:1px solid var(--line)!important;padding:15px 0!important;font-size:.84rem!important}
+.focus-list li span{color:var(--olive-dark)!important;margin-right:14px!important}
+.aside-note{color:var(--olive-dark)!important;font-size:.68rem!important;letter-spacing:.1em!important}
+.career-path{border-top:1px solid var(--line)!important;margin-top:60px!important;padding-top:28px!important}
+.career-step b{font-size:.88rem!important}
+.career-step small{font-size:.72rem!important;color:var(--muted)!important}
+.section-experience{background:#e9e9df!important}
+.timeline{border-top:1px solid var(--line)!important}
+.timeline-entry{grid-template-columns:190px 1fr!important;gap:5vw!important;border-bottom:1px solid var(--line)!important;padding:34px 0!important}
+.timeline-date span{color:var(--olive-dark)!important}
+.timeline-org{font-size:.68rem!important;letter-spacing:.12em!important;color:var(--olive-dark)!important}
+.timeline-body h3{font-size:clamp(1.35rem,2.5vw,2rem)!important;letter-spacing:-.045em!important}
+.timeline-summary{font-size:.9rem!important;color:var(--muted)!important}
+.responsibility-list li{font-size:.82rem!important;line-height:1.75!important;color:#4e5b53!important}
+.project-toolbar{border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;padding:20px 0!important}
+.filter-chip{border-radius:2px!important;border:1px solid var(--line)!important;background:transparent!important;font-size:.7rem!important;padding:10px 14px!important}
+.filter-chip.is-active{background:var(--ink)!important;color:var(--paper)!important;border-color:var(--ink)!important}
+.project-grid{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:24px!important;margin-top:30px!important}
+.project-card{grid-column:span 6!important;background:#eeeee6!important;border:1px solid var(--line)!important;border-radius:2px!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;transition:transform .25s ease,box-shadow .25s ease!important}
+.project-card:hover{transform:translateY(-4px)!important;box-shadow:10px 12px 0 rgba(23,36,31,.08)!important}
+.project-card.project-featured{grid-column:span 7!important}
+.project-card.project-card-wide{grid-column:span 5!important}
+.project-card-top{padding:18px 22px!important;border-bottom:1px solid var(--line)!important;background:#f4f3ed!important;display:flex!important;justify-content:space-between!important;gap:16px!important}
+.project-number{color:var(--olive-dark)!important;font-weight:800!important}
+.project-domain{color:var(--muted)!important;text-align:right!important;font-size:.6rem!important}
+.project-visual{height:230px!important;position:relative!important;background-color:#dfe4d8!important;background-size:cover!important;background-position:center!important;overflow:hidden!important}
+.project-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(15,35,27,.12),rgba(15,35,27,.62))!important}
+.project-visual-water{background-image:url("https://www.grundfos.com/content/dam/global/page-assets/learn/research-and-insights/hero/learn-article-whitepaper-water-utility-wastewater-se-sl-2-hero-master.jpg")!important}
+.project-visual-industrial{background-image:url("https://grundfos.scene7.com/is/image/grundfos/grundfos-rakwa-case-s-pumps-pumping-stations-regular-wide-master%3A400x300?dpr=off&hei=788&wid=1050")!important}
+.project-visual-controls{background-image:url("https://grundfos.scene7.com/is/image/grundfos/Post%201%20Article")!important}
+.project-visual-building{background-image:url("https://www.grundfos.com/content/dam/global/page-assets/learn/research-and-insights/hero/learn-article-whitepaper-water-utility-wastewater-se-sl-2-hero-master.jpg")!important}
+.project-visual-energy{background-image:linear-gradient(135deg,#c5d2b2,#6d8b7d)!important}
+.project-visual .visual-code{position:absolute!important;bottom:18px!important;right:20px!important;z-index:2!important;color:#f4f3ed!important;font-size:.67rem!important;letter-spacing:.14em!important;font-weight:800!important}
+.project-visual .visual-figure,.project-visual .building-lines,.project-visual .pump-symbol,.project-visual .control-lines,.project-visual .control-node,.project-visual .gear-shape,.project-visual .solar-panel,.project-visual .solar-sun{opacity:.18!important}
+.project-card-content{padding:26px!important;display:flex!important;flex:1!important;flex-direction:column!important}
+.project-location{color:var(--olive-dark)!important;font-size:.62rem!important;margin-bottom:12px!important}
+.project-card-content h3{font-size:clamp(1.35rem,2.3vw,2rem)!important;line-height:1.12!important;letter-spacing:-.05em!important;font-weight:800!important}
+.project-excerpt{font-size:.88rem!important;line-height:1.7!important;color:var(--muted)!important}
+.project-facts{display:flex!important;flex-wrap:wrap!important;gap:8px!important;margin:14px 0 24px!important}
+.project-facts span{background:#e1e5d8!important;color:#536747!important;font-size:.67rem!important;font-weight:700!important;padding:9px 11px!important}
+.project-details{border-top:1px solid var(--line)!important;margin-top:auto!important;padding-top:18px!important}
+.project-details summary{font-size:.7rem!important;letter-spacing:.1em!important;text-transform:uppercase!important;font-weight:800!important;color:var(--ink)!important}
+.project-details summary span{color:var(--olive-dark)!important}
+.details-content{padding-top:20px!important}
+.detail-block{border-bottom:1px solid var(--line)!important;padding:14px 0!important}
+.detail-block h4{font-size:.72rem!important;color:var(--olive-dark)!important;letter-spacing:.08em!important;text-transform:uppercase!important}
+.detail-block p,.detail-block li{font-size:.8rem!important;line-height:1.8!important;color:var(--muted)!important}
+.portfolio-note{font-size:.76rem!important;line-height:1.8!important;color:var(--muted)!important;border-top:1px solid var(--line)!important;margin-top:30px!important;padding-top:20px!important}
+.section-expertise{background:var(--paper)!important}
+.expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important}
+.expertise-card{background:#e9e9df!important;border:1px solid var(--line)!important;padding:30px!important;border-radius:2px!important}
+.expertise-card-featured{background:var(--ink)!important;color:var(--paper)!important}
+.expertise-number{color:var(--olive-dark)!important;font-size:.72rem!important}
+.expertise-card-featured .expertise-number{color:#b5c58e!important}
+.expertise-card h3{font-size:1.55rem!important;letter-spacing:-.05em!important}
+.expertise-card p{font-size:.83rem!important;line-height:1.7!important;color:var(--muted)!important}
+.expertise-card-featured p{color:#b7c3b8!important}
+.skill-tags span{border:1px solid var(--line)!important;border-radius:2px!important;font-size:.68rem!important;padding:8px 10px!important}
+.expertise-card-featured .skill-tags span{border-color:rgba(244,243,237,.2)!important;color:#dbe4d6!important}
+.tool-list div{border-bottom:1px solid var(--line)!important;padding:11px 0!important;font-size:.78rem!important}
+.section-education{background:#e9e9df!important}
+.education-layout{gap:35px!important}
+.education-layout h2{font-size:clamp(2rem,4vw,3.8rem)!important;letter-spacing:-.07em!important}
+.education-card{background:var(--paper)!important;border:1px solid var(--line)!important;padding:30px!important}
+.education-year{color:var(--olive-dark)!important;font-size:2.5rem!important;font-weight:800!important;letter-spacing:-.08em!important}
+.education-card h3{font-size:1.5rem!important;letter-spacing:-.04em!important}
+.contact-section{background:var(--ink)!important;padding:90px 0!important}
+.contact-shell{gap:8vw!important}
+.contact-copy h2{font-size:clamp(2.7rem,5vw,5.3rem)!important;line-height:.98!important;letter-spacing:-.075em!important}
+.contact-copy h2 em{color:#b5c58e!important;font-style:normal!important}
+.contact-copy p:not(.section-index){color:#b8c4b8!important;font-size:.9rem!important;line-height:1.8!important}
+.contact-link{border-bottom:1px solid rgba(244,243,237,.2)!important;padding:22px 0!important}
+.contact-link strong{font-size:.9rem!important}
+.contact-link-label{color:#b5c58e!important}
+.site-footer{background:#111d18!important;color:#aab7aa!important}
+.footer-inner{padding:24px 0!important}
+.footer-mark{color:#f4f3ed!important;font-weight:800!important;letter-spacing:.08em!important}
+.footer-mark span{color:#b5c58e!important}
+.site-footer p,.site-footer span{font-size:.68rem!important}
+@media(max-width:900px){
+ .container{width:min(100% - 40px,720px)}
+ .hero{padding:50px 0 24px!important}
+ .hero-grid{grid-template-columns:1fr!important;gap:30px!important}
+ .hero-visual{min-height:360px!important}
+ .hero-bottom{margin-top:34px!important;gap:12px!important;flex-wrap:wrap!important}
+ .section{padding:78px 0!important}
+ .section-heading{grid-template-columns:1fr!important;gap:18px!important;margin-bottom:38px!important}
+ .profile-layout{grid-template-columns:1fr!important;gap:30px!important}
+ .timeline-entry{grid-template-columns:130px 1fr!important;gap:24px!important}
+ .project-card,.project-card.project-featured,.project-card.project-card-wide{grid-column:span 6!important}
+ .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .metric-item{padding:14px 16px!important;border-bottom:1px solid var(--line)!important}
+ .metric-item:nth-child(2){border-right:0!important}
+ .expertise-grid{grid-template-columns:1fr!important}
+ .contact-shell{grid-template-columns:1fr!important;gap:35px!important}
+}
+@media(max-width:600px){
+ .container{width:calc(100% - 32px)}
+ .nav-shell{min-height:68px}
+ .primary-nav{background:var(--paper)!important;border-top:1px solid var(--line)!important}
+ .hero{padding:40px 0 20px!important}
+ .hero h1{font-size:clamp(3.5rem,16vw,5.2rem)!important}
+ .hero-visual{min-height:320px!important}
+ .hero-bottom{font-size:.56rem!important;letter-spacing:.1em!important}
+ .hero-bottom-rule{width:18px!important}
+ .metric-grid{padding:16px 0!important}
+ .metric-item{padding:12px 10px!important}
+ .metric-item strong{font-size:2.35rem!important}
+ .metric-item span{font-size:.68rem!important}
+ .section{padding:62px 0!important}
+ .section-heading h2{font-size:clamp(2.45rem,12vw,3.7rem)!important}
+ .timeline-entry{grid-template-columns:1fr!important;gap:12px!important;padding:26px 0!important}
+ .timeline-date{display:flex!important;justify-content:space-between!important}
+ .project-toolbar{padding:14px 0!important}
+ .filter-group{display:flex!important;overflow-x:auto!important;white-space:nowrap!important;gap:8px!important;padding-bottom:5px!important}
+ .filter-chip{flex:0 0 auto!important}
+ .project-grid{grid-template-columns:1fr!important;gap:18px!important}
+ .project-card,.project-card.project-featured,.project-card.project-card-wide{grid-column:1!important}
+ .project-visual{height:210px!important}
+ .project-card-content{padding:22px!important}
+ .project-card-content h3{font-size:1.65rem!important}
+ .expertise-card{padding:22px!important}
+ .education-card{padding:22px!important}
+ .contact-section{padding:65px 0!important}
+ .contact-copy h2{font-size:clamp(2.8rem,13vw,4.1rem)!important}
+ .contact-link strong{overflow-wrap:anywhere!important;font-size:.8rem!important}
+ .footer-inner{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:10px!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card{transition:none!important}}
